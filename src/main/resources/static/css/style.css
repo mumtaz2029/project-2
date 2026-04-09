@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b, #2563eb);
+    color: #ffffff;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.card {
+    max-width: 900px;
+    width: 100%;
+    background: rgba(15, 23, 42, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 24px;
+    padding: 3rem;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.eyebrow {
+    color: #93c5fd;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12rem;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.subtitle {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: #dbeafe;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 2rem 0;
+}
+
+.chips span {
+    background: rgba(59, 130, 246, 0.2);
+    border: 1px solid rgba(191, 219, 254, 0.2);
+    padding: 0.7rem 1rem;
+    border-radius: 999px;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.details div {
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 18px;
+    padding: 1.5rem;
+}
+
+.details h2 {
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+.details p {
+    color: #dbeafe;
+    line-height: 1.7;
+}
